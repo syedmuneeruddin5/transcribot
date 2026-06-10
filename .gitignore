@@ -2,4 +2,5 @@ models/
 __pycache__/
 .idea/
 .env
+.venv
 settings.json
